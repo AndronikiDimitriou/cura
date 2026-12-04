@@ -9,10 +9,10 @@ Cura is a mobile application designed to help users manage medication schedules 
 Visit the [Cura installation page](https://andronikidimitriou.github.io/cura/install.html) for installation instructions.
 
 ### Android
-[Download Cura for Android (APK)](https://github.com/AndronikiDimitriou/cura/releases/download/v2.2-public-20261122/Cura.apk)
+[Download Cura for Android (APK)](https://github.com/AndronikiDimitriou/cura/releases/latest/download/Cura.apk)
 
 ### iOS
-[Download Cura for iOS (IPA)](https://github.com/AndronikiDimitriou/cura/releases/download/v2.2-ios-public-20261122/Cura.ipa)
+[Download Cura for iOS (IPA)](https://github.com/AndronikiDimitriou/cura/releases/latest/download/Cura.ipa)
 
 **Note:** iOS installation is free using AltStore and a Mac or Windows computer. Free installs must be refreshed every 7 days. See the [installation page](https://andronikidimitriou.github.io/cura/install.html) for step-by-step instructions.
 
