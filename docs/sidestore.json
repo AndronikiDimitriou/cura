@@ -14,12 +14,12 @@
       "tintColor": "1F7A6D",
       "versions": [
         {
-          "version": "2.95",
-          "buildVersion": "202612052307",
-          "date": "2026-12-05T22:13:03.941Z",
-          "downloadURL": "https://github.com/AndronikiDimitriou/cura/releases/download/v2.95-20261205-2312/Cura.ipa",
-          "size": 37931064,
-          "localizedDescription": "Cura 2.95"
+          "version": "2.96",
+          "buildVersion": "202612060041",
+          "date": "2026-12-05T23:47:58.384Z",
+          "downloadURL": "https://github.com/AndronikiDimitriou/cura/releases/download/v2.96-20261206-0047/Cura.ipa",
+          "size": 37932808,
+          "localizedDescription": "Cura 2.96"
         }
       ]
     }
