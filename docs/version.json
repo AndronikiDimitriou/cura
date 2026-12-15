@@ -1,12 +1,12 @@
 {
-  "version": "2.107",
+  "version": "2.108",
   "page": "https://andronikidimitriou.github.io/cura/install.html",
-  "android": "2026-12-14 16:54",
-  "apk": "https://github.com/AndronikiDimitriou/cura/releases/download/v2.107-20261214-1711/Cura.apk",
-  "ios": "2026-12-14 17:04",
-  "ipa": "https://github.com/AndronikiDimitriou/cura/releases/download/v2.107-20261214-1711/Cura.ipa",
-  "iosVersion": "2.107",
-  "iosBuild": "202612141704",
-  "iosSize": 37951930,
-  "iosDate": "2026-12-14T16:12:17.008Z"
+  "android": "2026-12-15 01:25",
+  "apk": "https://github.com/AndronikiDimitriou/cura/releases/download/v2.108-20261215-0139/Cura.apk",
+  "ios": "2026-12-15 01:34",
+  "ipa": "https://github.com/AndronikiDimitriou/cura/releases/download/v2.108-20261215-0139/Cura.ipa",
+  "iosVersion": "2.108",
+  "iosBuild": "202612150134",
+  "iosSize": 37968206,
+  "iosDate": "2026-12-15T00:40:02.295Z"
 }
